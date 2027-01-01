@@ -415,7 +415,7 @@ export default function Home() {
 
         <p>Designed and built by Jagan.R</p>
 
-        <p>© {new Date().getFullYear()} All rights reserved.</p>
+        <p>© 2027 All rights reserved.</p>
       </footer>
     </main>
   );
